@@ -1,1 +1,19 @@
 ECHO is on.
+# Ignore a specific file
+.env
+secrets.json
+
+# Ignore all files with a specific extension
+*.log
+*.tmp
+
+# Ignore an entire folder and its contents (use a trailing slash)
+node_modules/
+build/
+
+# Ignore a file only in the root directory (use a leading slash)
+/config.local.js
+
+# Make an exception to a previous rule (use an exclamation mark)
+*.md
+!README.md
